@@ -1,9 +1,9 @@
 name: Daily Agents Radar
 
 on:
-  schedule:
+  # schedule:
     # 每天 00:00 UTC = 08:00 CST (UTC+8)
-    - cron: "0 0 * * *"
+    # - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
